@@ -1,0 +1,465 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		000000000000000000000101 /* main.mm in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000201 /* main.mm */; };
+		000000000000000000000102 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000203 /* Assets.xcassets */; };
+		000000000000000000000103 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000204 /* LaunchScreen.storyboard */; };
+		000000000000000000000104 /* HuxerUILibraries in Frameworks */ = {isa = PBXBuildFile; productRef = 000000000000000000000901 /* HuxerUILibraries */; };
+		180F4C12E0B45F753356AC96 /* LiveActivitiesAttributes in Frameworks */ = {isa = PBXBuildFile; productRef = 65721AD9B4EBC35DE33C09C2 /* LiveActivitiesAttributes */; };
+		22C840BCD29068AAA445C39D /* DeliveryWidget.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 3F1BCBDE08449B41713EA718 /* DeliveryWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		E9BB77B53F48BEC26CF41F66 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AFE849E1AB657A97943D91BC /* Foundation.framework */; };
+		FAB4312EC82A2550A0AAF716 /* DeliveryWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84B1CB9FF9E43DBA82FEAC46 /* DeliveryWidget.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		9140A75E1142F4BB26AA50C3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 000000000000000000000600 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B21BBA8237A256EDDBF73CAD;
+			remoteInfo = DeliveryWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		14F5F3D87D6ACCFE3F944979 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				22C840BCD29068AAA445C39D /* DeliveryWidget.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		000000000000000000000200 /* LiveActivities Preview.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "LiveActivities Preview.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000201 /* main.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = main.mm; sourceTree = "<group>"; };
+		000000000000000000000202 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		000000000000000000000203 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		000000000000000000000204 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		000000000000000000000205 /* Base.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Base.xcconfig; sourceTree = "<group>"; };
+		000000000000000000000206 /* Debug.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Debug.xcconfig; sourceTree = "<group>"; };
+		000000000000000000000207 /* Release.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Release.xcconfig; sourceTree = "<group>"; };
+		000000000000000000000208 /* Local.xcconfig.example */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Local.xcconfig.example; sourceTree = "<group>"; };
+		000000000000000000000209 /* build_huxerui_core.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = build_huxerui_core.sh; sourceTree = "<group>"; };
+		00000000000000000000020A /* stage_huxerui_resources.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = stage_huxerui_resources.sh; sourceTree = "<group>"; };
+		3F1BCBDE08449B41713EA718 /* DeliveryWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = DeliveryWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		84B1CB9FF9E43DBA82FEAC46 /* DeliveryWidget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DeliveryWidget.swift; sourceTree = "<group>"; };
+		9006E4C0305A0EAEFC477072 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AFE849E1AB657A97943D91BC /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		000000000000000000000302 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000104 /* HuxerUILibraries in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D8AFF355DFDD9AB55D95B95C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E9BB77B53F48BEC26CF41F66 /* Foundation.framework in Frameworks */,
+				180F4C12E0B45F753356AC96 /* LiveActivitiesAttributes in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		000000000000000000000400 = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000401 /* App */,
+				000000000000000000000402 /* Config */,
+				000000000000000000000404 /* Scripts */,
+				000000000000000000000403 /* Products */,
+				D953ECC3E6E68DB8A42DC5D4 /* Frameworks */,
+				65B2A49A2801FE3215D5902A /* DeliveryWidget */,
+			);
+			sourceTree = "<group>";
+		};
+		000000000000000000000401 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000201 /* main.mm */,
+				000000000000000000000202 /* Info.plist */,
+				000000000000000000000203 /* Assets.xcassets */,
+				000000000000000000000204 /* LaunchScreen.storyboard */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		000000000000000000000402 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000205 /* Base.xcconfig */,
+				000000000000000000000206 /* Debug.xcconfig */,
+				000000000000000000000207 /* Release.xcconfig */,
+				000000000000000000000208 /* Local.xcconfig.example */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		000000000000000000000403 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000200 /* LiveActivities Preview.app */,
+				3F1BCBDE08449B41713EA718 /* DeliveryWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		000000000000000000000404 /* Scripts */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000209 /* build_huxerui_core.sh */,
+				00000000000000000000020A /* stage_huxerui_resources.sh */,
+			);
+			path = Scripts;
+			sourceTree = "<group>";
+		};
+		65B2A49A2801FE3215D5902A /* DeliveryWidget */ = {
+			isa = PBXGroup;
+			children = (
+				84B1CB9FF9E43DBA82FEAC46 /* DeliveryWidget.swift */,
+				9006E4C0305A0EAEFC477072 /* Info.plist */,
+			);
+			name = DeliveryWidget;
+			path = DeliveryWidget;
+			sourceTree = "<group>";
+		};
+		D70E5D69DAEC7D83FBCCFFED /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				AFE849E1AB657A97943D91BC /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		D953ECC3E6E68DB8A42DC5D4 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				D70E5D69DAEC7D83FBCCFFED /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		000000000000000000000500 /* example_live_activities */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000702 /* Build configuration list for PBXNativeTarget "example_live_activities" */;
+			buildPhases = (
+				000000000000000000000304 /* Build HuxerUI Core */,
+				000000000000000000000301 /* Sources */,
+				000000000000000000000302 /* Frameworks */,
+				000000000000000000000303 /* Resources */,
+				000000000000000000000305 /* Stage HuxerUI Resources */,
+				14F5F3D87D6ACCFE3F944979 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DDBB8A0A57B8F92E323548EB /* PBXTargetDependency */,
+			);
+			name = example_live_activities;
+			packageProductDependencies = (
+				000000000000000000000901 /* HuxerUILibraries */,
+			);
+			productName = "LiveActivities Preview";
+			productReference = 000000000000000000000200 /* LiveActivities Preview.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B21BBA8237A256EDDBF73CAD /* DeliveryWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 15FE5336D7D63926C7AF2576 /* Build configuration list for PBXNativeTarget "DeliveryWidget" */;
+			buildPhases = (
+				5EAF1CDBF1BD8652E134668D /* Sources */,
+				D8AFF355DFDD9AB55D95B95C /* Frameworks */,
+				63EA5F5858E942211FFDDFCF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DeliveryWidget;
+			packageProductDependencies = (
+				65721AD9B4EBC35DE33C09C2 /* LiveActivitiesAttributes */,
+			);
+			productName = DeliveryWidget;
+			productReference = 3F1BCBDE08449B41713EA718 /* DeliveryWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000000000000000000600 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					000000000000000000000500 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 000000000000000000000701 /* Build configuration list for PBXProject "example_live_activities" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 000000000000000000000400;
+			packageReferences = (
+				000000000000000000000900 /* XCLocalSwiftPackageReference "libraries" */,
+				697B0634C91FFDEBAF2ADE62 /* XCLocalSwiftPackageReference "LiveActivities" */,
+			);
+			productRefGroup = 000000000000000000000403 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				000000000000000000000500 /* example_live_activities */,
+				B21BBA8237A256EDDBF73CAD /* DeliveryWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		000000000000000000000303 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000102 /* Assets.xcassets in Resources */,
+				000000000000000000000103 /* LaunchScreen.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		63EA5F5858E942211FFDDFCF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		000000000000000000000304 /* Build HuxerUI Core */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Build HuxerUI Core";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "/bin/sh \"$PROJECT_DIR/Scripts/build_huxerui_core.sh\"\n";
+		};
+		000000000000000000000305 /* Stage HuxerUI Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Stage HuxerUI Resources";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "/bin/sh \"$PROJECT_DIR/Scripts/stage_huxerui_resources.sh\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		000000000000000000000301 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000101 /* main.mm in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5EAF1CDBF1BD8652E134668D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FAB4312EC82A2550A0AAF716 /* DeliveryWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		DDBB8A0A57B8F92E323548EB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = DeliveryWidget;
+			target = B21BBA8237A256EDDBF73CAD /* DeliveryWidget */;
+			targetProxy = 9140A75E1142F4BB26AA50C3 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		000000000000000000000801 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+			};
+			name = Debug;
+		};
+		000000000000000000000802 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+			};
+			name = Release;
+		};
+		000000000000000000000803 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 000000000000000000000206 /* Debug.xcconfig */;
+			buildSettings = {
+				INFOPLIST_FILE = App/Info.plist;
+				PRODUCT_NAME = "$(inherited)";
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		000000000000000000000804 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 000000000000000000000207 /* Release.xcconfig */;
+			buildSettings = {
+				INFOPLIST_FILE = App/Info.plist;
+				PRODUCT_NAME = "$(inherited)";
+				SDKROOT = iphoneos;
+			};
+			name = Release;
+		};
+		24EE24DE6B1900B1AC23B755 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DeliveryWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.huxerui.lib.liveactivities.preview.DeliveryWidget;
+				PRODUCT_NAME = DeliveryWidget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AE27CECCA823EA87F3B7FA84 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DeliveryWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.huxerui.lib.liveactivities.preview.DeliveryWidget;
+				PRODUCT_NAME = DeliveryWidget;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		000000000000000000000701 /* Build configuration list for PBXProject "example_live_activities" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000801 /* Debug */,
+				000000000000000000000802 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000702 /* Build configuration list for PBXNativeTarget "example_live_activities" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000803 /* Debug */,
+				000000000000000000000804 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		15FE5336D7D63926C7AF2576 /* Build configuration list for PBXNativeTarget "DeliveryWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				24EE24DE6B1900B1AC23B755 /* Release */,
+				AE27CECCA823EA87F3B7FA84 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		000000000000000000000900 /* XCLocalSwiftPackageReference "libraries" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../.huxerui/generated/ios/libraries;
+		};
+		697B0634C91FFDEBAF2ADE62 /* XCLocalSwiftPackageReference "LiveActivities" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../../../platform/ios/LiveActivities;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		000000000000000000000901 /* HuxerUILibraries */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 000000000000000000000900 /* XCLocalSwiftPackageReference "libraries" */;
+			productName = HuxerUILibraries;
+		};
+		65721AD9B4EBC35DE33C09C2 /* LiveActivitiesAttributes */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 697B0634C91FFDEBAF2ADE62 /* XCLocalSwiftPackageReference "LiveActivities" */;
+			productName = LiveActivitiesAttributes;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 000000000000000000000600 /* Project object */;
+}
